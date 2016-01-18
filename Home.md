@@ -1,5 +1,9 @@
 # PxIexpress
 PxI Express ''Open" Game Console/Set Top Box
 
+https://github.com/kamilion/PxIexpress/wiki/HardwarePrototypeSpec
 
-Please see the wiki for more information, or open an issue to start a discussion!
+https://github.com/kamilion/PxIexpress/wiki/Rational
+
+https://github.com/kamilion/PxIexpress/wiki/Todo
+
